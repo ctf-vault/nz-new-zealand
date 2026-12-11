@@ -1,4 +1,450 @@
 {
-  "competitions": [],
+  "competitions": [
+    {
+      "editions": [
+        {
+          "divisions": [],
+          "name": "VuwCTF 2025",
+          "path": "competitions/vuwctf/2025",
+          "rounds": [
+            {
+              "challenges": [
+                {
+                  "category": "crypto",
+                  "id": "vuwctf-2025-main-crypto-001",
+                  "name": "delicious_cooking",
+                  "path": "competitions/vuwctf/2025/rounds/main/crypto/001-delicious-cooking",
+                  "slug": "001-delicious-cooking"
+                },
+                {
+                  "category": "crypto",
+                  "id": "vuwctf-2025-main-crypto-002",
+                  "name": "totally_random_art",
+                  "path": "competitions/vuwctf/2025/rounds/main/crypto/002-totally-random-art",
+                  "slug": "002-totally-random-art"
+                },
+                {
+                  "category": "forensics",
+                  "id": "vuwctf-2025-main-forensics-001",
+                  "name": "1.5x_engineer_1",
+                  "path": "competitions/vuwctf/2025/rounds/main/forensics/001-1-5x-engineer-1",
+                  "slug": "001-1-5x-engineer-1"
+                },
+                {
+                  "category": "forensics",
+                  "id": "vuwctf-2025-main-forensics-002",
+                  "name": "1.5x_engineer_2",
+                  "path": "competitions/vuwctf/2025/rounds/main/forensics/002-1-5x-engineer-2",
+                  "slug": "002-1-5x-engineer-2"
+                },
+                {
+                  "category": "forensics",
+                  "id": "vuwctf-2025-main-forensics-003",
+                  "name": "Matroiska",
+                  "path": "competitions/vuwctf/2025/rounds/main/forensics/003-matroiska",
+                  "slug": "003-matroiska"
+                },
+                {
+                  "category": "forensics",
+                  "id": "vuwctf-2025-main-forensics-004",
+                  "name": "undercut",
+                  "path": "competitions/vuwctf/2025/rounds/main/forensics/004-undercut",
+                  "slug": "004-undercut"
+                },
+                {
+                  "category": "misc",
+                  "id": "vuwctf-2025-main-misc-001",
+                  "name": "bleep_bloop",
+                  "path": "competitions/vuwctf/2025/rounds/main/misc/001-bleep-bloop",
+                  "slug": "001-bleep-bloop"
+                },
+                {
+                  "category": "misc",
+                  "id": "vuwctf-2025-main-misc-002",
+                  "name": "not_turing_complete",
+                  "path": "competitions/vuwctf/2025/rounds/main/misc/002-not-turing-complete",
+                  "slug": "002-not-turing-complete"
+                },
+                {
+                  "category": "osint",
+                  "id": "vuwctf-2025-main-osint-001",
+                  "name": "Its_News",
+                  "path": "competitions/vuwctf/2025/rounds/main/osint/001-its-news",
+                  "slug": "001-its-news"
+                },
+                {
+                  "category": "osint",
+                  "id": "vuwctf-2025-main-osint-002",
+                  "name": "computneter",
+                  "path": "competitions/vuwctf/2025/rounds/main/osint/002-computneter",
+                  "slug": "002-computneter"
+                },
+                {
+                  "category": "osint",
+                  "id": "vuwctf-2025-main-osint-003",
+                  "name": "rogue",
+                  "path": "competitions/vuwctf/2025/rounds/main/osint/003-rogue",
+                  "slug": "003-rogue"
+                },
+                {
+                  "category": "osint",
+                  "id": "vuwctf-2025-main-osint-004",
+                  "name": "whats_a_transistor",
+                  "path": "competitions/vuwctf/2025/rounds/main/osint/004-whats-a-transistor",
+                  "slug": "004-whats-a-transistor"
+                },
+                {
+                  "category": "pwn",
+                  "id": "vuwctf-2025-main-pwn-001",
+                  "name": "blazingly_fast_memory_unsafe",
+                  "path": "competitions/vuwctf/2025/rounds/main/pwn/001-blazingly-fast-memory-unsafe",
+                  "slug": "001-blazingly-fast-memory-unsafe"
+                },
+                {
+                  "category": "pwn",
+                  "id": "vuwctf-2025-main-pwn-002",
+                  "name": "fruit_ninja",
+                  "path": "competitions/vuwctf/2025/rounds/main/pwn/002-fruit-ninja",
+                  "slug": "002-fruit-ninja"
+                },
+                {
+                  "category": "pwn",
+                  "id": "vuwctf-2025-main-pwn-003",
+                  "name": "idempotence",
+                  "path": "competitions/vuwctf/2025/rounds/main/pwn/003-idempotence",
+                  "slug": "003-idempotence"
+                },
+                {
+                  "category": "pwn",
+                  "id": "vuwctf-2025-main-pwn-004",
+                  "name": "kiwiphone",
+                  "path": "competitions/vuwctf/2025/rounds/main/pwn/004-kiwiphone",
+                  "slug": "004-kiwiphone"
+                },
+                {
+                  "category": "pwn",
+                  "id": "vuwctf-2025-main-pwn-005",
+                  "name": "tokaido",
+                  "path": "competitions/vuwctf/2025/rounds/main/pwn/005-tokaido",
+                  "slug": "005-tokaido"
+                },
+                {
+                  "category": "rev",
+                  "id": "vuwctf-2025-main-rev-001",
+                  "name": "Classy_People_Dont_Debug",
+                  "path": "competitions/vuwctf/2025/rounds/main/rev/001-classy-people-dont-debug",
+                  "slug": "001-classy-people-dont-debug"
+                },
+                {
+                  "category": "rev",
+                  "id": "vuwctf-2025-main-rev-002",
+                  "name": "a_new_machine",
+                  "path": "competitions/vuwctf/2025/rounds/main/rev/002-a-new-machine",
+                  "slug": "002-a-new-machine"
+                },
+                {
+                  "category": "rev",
+                  "id": "vuwctf-2025-main-rev-003",
+                  "name": "math_solver",
+                  "path": "competitions/vuwctf/2025/rounds/main/rev/003-math-solver",
+                  "slug": "003-math-solver"
+                },
+                {
+                  "category": "rev",
+                  "id": "vuwctf-2025-main-rev-004",
+                  "name": "missing_function",
+                  "path": "competitions/vuwctf/2025/rounds/main/rev/004-missing-function",
+                  "slug": "004-missing-function"
+                },
+                {
+                  "category": "rev",
+                  "id": "vuwctf-2025-main-rev-005",
+                  "name": "ngawari_vm",
+                  "path": "competitions/vuwctf/2025/rounds/main/rev/005-ngawari-vm",
+                  "slug": "005-ngawari-vm"
+                },
+                {
+                  "category": "rev",
+                  "id": "vuwctf-2025-main-rev-006",
+                  "name": "string_inspector",
+                  "path": "competitions/vuwctf/2025/rounds/main/rev/006-string-inspector",
+                  "slug": "006-string-inspector"
+                },
+                {
+                  "category": "rev",
+                  "id": "vuwctf-2025-main-rev-007",
+                  "name": "trianglification",
+                  "path": "competitions/vuwctf/2025/rounds/main/rev/007-trianglification",
+                  "slug": "007-trianglification"
+                },
+                {
+                  "category": "web",
+                  "id": "vuwctf-2025-main-web-001",
+                  "name": "Go_Go_Cyber_Ranger",
+                  "path": "competitions/vuwctf/2025/rounds/main/web/001-go-go-cyber-ranger",
+                  "slug": "001-go-go-cyber-ranger"
+                },
+                {
+                  "category": "web",
+                  "id": "vuwctf-2025-main-web-002",
+                  "name": "fishsite",
+                  "path": "competitions/vuwctf/2025/rounds/main/web/002-fishsite",
+                  "slug": "002-fishsite"
+                },
+                {
+                  "category": "web",
+                  "id": "vuwctf-2025-main-web-003",
+                  "name": "hangdle",
+                  "path": "competitions/vuwctf/2025/rounds/main/web/003-hangdle",
+                  "slug": "003-hangdle"
+                }
+              ],
+              "division_id": null,
+              "id": "main",
+              "name": "Main",
+              "path": "competitions/vuwctf/2025/rounds/main"
+            }
+          ],
+          "year": 2025
+        },
+        {
+          "divisions": [],
+          "name": "VuwCTF 2026",
+          "path": "competitions/vuwctf/2026",
+          "rounds": [
+            {
+              "challenges": [
+                {
+                  "category": "crypto",
+                  "id": "vuwctf-2026-main-crypto-001",
+                  "name": "D",
+                  "path": "competitions/vuwctf/2026/rounds/main/crypto/001-d",
+                  "slug": "001-d"
+                },
+                {
+                  "category": "crypto",
+                  "id": "vuwctf-2026-main-crypto-002",
+                  "name": "concord",
+                  "path": "competitions/vuwctf/2026/rounds/main/crypto/002-concord",
+                  "slug": "002-concord"
+                },
+                {
+                  "category": "crypto",
+                  "id": "vuwctf-2026-main-crypto-003",
+                  "name": "farming",
+                  "path": "competitions/vuwctf/2026/rounds/main/crypto/003-farming",
+                  "slug": "003-farming"
+                },
+                {
+                  "category": "crypto",
+                  "id": "vuwctf-2026-main-crypto-004",
+                  "name": "nom_nom",
+                  "path": "competitions/vuwctf/2026/rounds/main/crypto/004-nom-nom",
+                  "slug": "004-nom-nom"
+                },
+                {
+                  "category": "crypto",
+                  "id": "vuwctf-2026-main-crypto-005",
+                  "name": "visionary",
+                  "path": "competitions/vuwctf/2026/rounds/main/crypto/005-visionary",
+                  "slug": "005-visionary"
+                },
+                {
+                  "category": "forensics",
+                  "id": "vuwctf-2026-main-forensics-001",
+                  "name": "barcode",
+                  "path": "competitions/vuwctf/2026/rounds/main/forensics/001-barcode",
+                  "slug": "001-barcode"
+                },
+                {
+                  "category": "forensics",
+                  "id": "vuwctf-2026-main-forensics-002",
+                  "name": "compression",
+                  "path": "competitions/vuwctf/2026/rounds/main/forensics/002-compression",
+                  "slug": "002-compression"
+                },
+                {
+                  "category": "forensics",
+                  "id": "vuwctf-2026-main-forensics-003",
+                  "name": "compression_2",
+                  "path": "competitions/vuwctf/2026/rounds/main/forensics/003-compression-2",
+                  "slug": "003-compression-2"
+                },
+                {
+                  "category": "forensics",
+                  "id": "vuwctf-2026-main-forensics-004",
+                  "name": "copland_opportunity",
+                  "path": "competitions/vuwctf/2026/rounds/main/forensics/004-copland-opportunity",
+                  "slug": "004-copland-opportunity"
+                },
+                {
+                  "category": "forensics",
+                  "id": "vuwctf-2026-main-forensics-005",
+                  "name": "copland_spirit",
+                  "path": "competitions/vuwctf/2026/rounds/main/forensics/005-copland-spirit",
+                  "slug": "005-copland-spirit"
+                },
+                {
+                  "category": "misc",
+                  "id": "vuwctf-2026-main-misc-001",
+                  "name": "concealed",
+                  "path": "competitions/vuwctf/2026/rounds/main/misc/001-concealed",
+                  "slug": "001-concealed"
+                },
+                {
+                  "category": "misc",
+                  "id": "vuwctf-2026-main-misc-002",
+                  "name": "fintech",
+                  "path": "competitions/vuwctf/2026/rounds/main/misc/002-fintech",
+                  "slug": "002-fintech"
+                },
+                {
+                  "category": "misc",
+                  "id": "vuwctf-2026-main-misc-003",
+                  "name": "squeak",
+                  "path": "competitions/vuwctf/2026/rounds/main/misc/003-squeak",
+                  "slug": "003-squeak"
+                },
+                {
+                  "category": "osint",
+                  "id": "vuwctf-2026-main-osint-001",
+                  "name": "buffalo",
+                  "path": "competitions/vuwctf/2026/rounds/main/osint/001-buffalo",
+                  "slug": "001-buffalo"
+                },
+                {
+                  "category": "osint",
+                  "id": "vuwctf-2026-main-osint-002",
+                  "name": "connected",
+                  "path": "competitions/vuwctf/2026/rounds/main/osint/002-connected",
+                  "slug": "002-connected"
+                },
+                {
+                  "category": "osint",
+                  "id": "vuwctf-2026-main-osint-003",
+                  "name": "cousin",
+                  "path": "competitions/vuwctf/2026/rounds/main/osint/003-cousin",
+                  "slug": "003-cousin"
+                },
+                {
+                  "category": "osint",
+                  "id": "vuwctf-2026-main-osint-004",
+                  "name": "festi",
+                  "path": "competitions/vuwctf/2026/rounds/main/osint/004-festi",
+                  "slug": "004-festi"
+                },
+                {
+                  "category": "osint",
+                  "id": "vuwctf-2026-main-osint-005",
+                  "name": "sage",
+                  "path": "competitions/vuwctf/2026/rounds/main/osint/005-sage",
+                  "slug": "005-sage"
+                },
+                {
+                  "category": "osint",
+                  "id": "vuwctf-2026-main-osint-006",
+                  "name": "taptaptap",
+                  "path": "competitions/vuwctf/2026/rounds/main/osint/006-taptaptap",
+                  "slug": "006-taptaptap"
+                },
+                {
+                  "category": "pwn",
+                  "id": "vuwctf-2026-main-pwn-001",
+                  "name": "gomoku",
+                  "path": "competitions/vuwctf/2026/rounds/main/pwn/001-gomoku",
+                  "slug": "001-gomoku"
+                },
+                {
+                  "category": "pwn",
+                  "id": "vuwctf-2026-main-pwn-002",
+                  "name": "moosecalc",
+                  "path": "competitions/vuwctf/2026/rounds/main/pwn/002-moosecalc",
+                  "slug": "002-moosecalc"
+                },
+                {
+                  "category": "pwn",
+                  "id": "vuwctf-2026-main-pwn-003",
+                  "name": "rewind",
+                  "path": "competitions/vuwctf/2026/rounds/main/pwn/003-rewind",
+                  "slug": "003-rewind"
+                },
+                {
+                  "category": "rev",
+                  "id": "vuwctf-2026-main-rev-001",
+                  "name": "Mixed_Moose",
+                  "path": "competitions/vuwctf/2026/rounds/main/rev/001-mixed-moose",
+                  "slug": "001-mixed-moose"
+                },
+                {
+                  "category": "rev",
+                  "id": "vuwctf-2026-main-rev-002",
+                  "name": "Mixed_Moose_EX",
+                  "path": "competitions/vuwctf/2026/rounds/main/rev/002-mixed-moose-ex",
+                  "slug": "002-mixed-moose-ex"
+                },
+                {
+                  "category": "rev",
+                  "id": "vuwctf-2026-main-rev-003",
+                  "name": "cc",
+                  "path": "competitions/vuwctf/2026/rounds/main/rev/003-cc",
+                  "slug": "003-cc"
+                },
+                {
+                  "category": "rev",
+                  "id": "vuwctf-2026-main-rev-004",
+                  "name": "dotsbedashing",
+                  "path": "competitions/vuwctf/2026/rounds/main/rev/004-dotsbedashing",
+                  "slug": "004-dotsbedashing"
+                },
+                {
+                  "category": "rev",
+                  "id": "vuwctf-2026-main-rev-005",
+                  "name": "ilikewords",
+                  "path": "competitions/vuwctf/2026/rounds/main/rev/005-ilikewords",
+                  "slug": "005-ilikewords"
+                },
+                {
+                  "category": "rev",
+                  "id": "vuwctf-2026-main-rev-006",
+                  "name": "objective_c",
+                  "path": "competitions/vuwctf/2026/rounds/main/rev/006-objective-c",
+                  "slug": "006-objective-c"
+                },
+                {
+                  "category": "web",
+                  "id": "vuwctf-2026-main-web-001",
+                  "name": "ant_universe",
+                  "path": "competitions/vuwctf/2026/rounds/main/web/001-ant-universe",
+                  "slug": "001-ant-universe"
+                },
+                {
+                  "category": "web",
+                  "id": "vuwctf-2026-main-web-002",
+                  "name": "just_download_it",
+                  "path": "competitions/vuwctf/2026/rounds/main/web/002-just-download-it",
+                  "slug": "002-just-download-it"
+                },
+                {
+                  "category": "web",
+                  "id": "vuwctf-2026-main-web-003",
+                  "name": "moosespell",
+                  "path": "competitions/vuwctf/2026/rounds/main/web/003-moosespell",
+                  "slug": "003-moosespell"
+                }
+              ],
+              "division_id": null,
+              "id": "main",
+              "name": "Main",
+              "path": "competitions/vuwctf/2026/rounds/main"
+            }
+          ],
+          "year": 2026
+        }
+      ],
+      "id": "vuwctf",
+      "name": "VuwCTF",
+      "path": "competitions/vuwctf"
+    }
+  ],
   "schema_version": "1.0"
 }
