@@ -1,0 +1,34 @@
+schema_version: '1.0'
+id: vuwctf
+name: VuwCTF
+country: NZ
+organizer:
+  name: VuwCTF
+  website: http://wgtn.ac.nz/
+website: https://2026.vuwctf.com/
+description: VuwCTF is a capture-the-flag competition organised by VuwCTF. The archive contains 2 edition(s), from 2025 to 2026.
+metadata:
+  established_year: 2025
+  recurring: true
+  formats:
+  - jeopardy
+status: active
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/1434/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 3012
+  url: https://ctftime.org/event/3012/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 3311
+  url: https://ctftime.org/event/3311/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/VuwCTF
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.
